@@ -2,11 +2,11 @@
 import streamlit as st
 import os
 
-from dotenv import load_dotenv
+import os
 from pypdf import PdfReader
 from google import genai
 
-load_dotenv()
+load_dotenv = lambda: None
 
 st.title("Mini RAG PDF Chatbot")
 st.write("Upload a PDF and ask questions about it.")
